@@ -47,7 +47,14 @@ Canberk Aydın'dır (“biz”). Sorularını <a href="mailto:orvenna.app@gmail.
 <h2>1. Topladığımız veriler</h2>
 <ul>
   <li><strong>Hesap bilgileri:</strong> adın, e-posta adresin, kullanıcı adın ve şifren. Şifren hiçbir zaman açık
-    hâlde saklanmaz; yalnızca geri çözülemeyen bir özeti (scrypt) tutulur.</li>
+    hâlde saklanmaz; yalnızca geri çözülemeyen bir özeti (scrypt) tutulur. Apple ya da Google ile giriş yaparsan
+    bu hizmetlerden yalnızca hesabının kimliğini, e-posta adresini (Apple'da gizlediysen Apple'ın verdiği aktarma
+    adresini) ve adını alırız; Apple/Google şifreni hiçbir zaman görmeyiz.</li>
+  <li><strong>Abonelik bilgileri:</strong> Orvenna+ satın alırsan ödemeyi Apple (App Store) alır; kart bilgilerini
+    görmeyiz. Aboneliğinin durumu (etkin mi, ne zaman bitiyor) RevenueCat üzerinden, rastgele bir abonelik
+    kimliğiyle öğrenilir; adın ve e-postan RevenueCat'e gönderilmez.</li>
+  <li><strong>Bildirim adresi:</strong> bildirimlere izin verirsen telefonunun bildirim adresi (push token) ve
+    uygulamanın dili saklanır; bildirimleri kapatınca ya da çıkış yapınca silinir.</li>
   <li><strong>Koşu verileri:</strong> uygulamayla kaydettiğin, GPX dosyası olarak yüklediğin ya da Apple Sağlık /
     Health Connect'ten aldırdığın koşuların GPS izi, tarihi, süresi ve mesafesi; bunlardan hesaplanan tamamlanan
     rotalar, süreler, puanlar ve rozetler.</li>
@@ -71,7 +78,9 @@ Canberk Aydın'dır (“biz”). Sorularını <a href="mailto:orvenna.app@gmail.
   <li>Koşunun bir rotayı gerçekten tamamlayıp tamamlamadığını doğrulamak, puan, rekor, rozet ve sıralamaları hesaplamak.</li>
   <li>Arkadaşlık, akış, kulüp ve yorum gibi sosyal özellikleri sunmak.</li>
   <li>Hileyi ve kötüye kullanımı önlemek, uygulamayı güvenli ve çalışır tutmak.</li>
-  <li>Ücretsiz sürümde reklam göstermek.</li>
+  <li>Ücretsiz sürümde reklam göstermek, Orvenna+ aboneliğini doğrulamak.</li>
+  <li>Şifreni unuttuğunda sıfırlama kodu e-postası göndermek ve sana bildirim (arkadaşlık isteği, tebrik, itiraz
+    sonucu, kulüp etkinliği gibi) göndermek.</li>
 </ul>
 <p>Hukuki dayanaklarımız: sözleşmenin ifası (hizmeti sunmak), meşru menfaat (güvenlik ve hile önleme) ve rızan
 (konum, Sağlık erişimi ve gerekli olduğu yerlerde reklamlar). Rızanı istediğin zaman telefonunun ayarlarından ya da
@@ -100,6 +109,12 @@ sağlayıcılarla, gerektiği kadar veri paylaşılır:</p>
 <ul>
   <li><strong>Hetzner Online GmbH (Almanya):</strong> Orvenna'nın sunucusu ve veritabanı burada barındırılır.</li>
   <li><strong>Google (AdMob):</strong> yukarıda açıklandığı gibi, yalnızca ücretsiz sürümde.</li>
+  <li><strong>Apple ve RevenueCat, Inc. (ABD):</strong> abonelik ödemesi ve abonelik durumunun doğrulanması
+    (rastgele abonelik kimliği ve satın alma bilgisi; adın ve e-postan gönderilmez).</li>
+  <li><strong>Apple / Google ile giriş:</strong> yalnızca bu yöntemle giriş yaparsan, kimliğini doğrulamak için.</li>
+  <li><strong>Expo (650 Industries, ABD) ve Apple Push Notification servisi:</strong> bildirimleri telefonuna
+    iletmek için bildirim adresi ve bildirimin metni.</li>
+  <li><strong>Google (Gmail):</strong> şifre sıfırlama e-postaları Orvenna'nın Gmail hesabından gönderilir.</li>
   <li><strong>Apple / Google harita hizmetleri:</strong> uygulamadaki haritalar telefonunun harita hizmetiyle
     (iOS'ta Apple Haritalar) çizilir; görüntülediğin harita alanı bu hizmete gider.</li>
   <li><strong>OpenStreetMap tabanlı yönlendirme ve yükseklik servisleri:</strong> bir rota önerdiğinde yalnızca
@@ -132,8 +147,9 @@ Birleşik Krallık'ta ICO) şikâyette bulunabilirsin.</p>
 
 <h2>9. Yurt dışına aktarım</h2>
 <p>Verilerin Avrupa Birliği'nde (Almanya) bulunan sunucularda saklanır. Türkiye'den kullanıyorsan verilerin bu
-nedenle yurt dışına aktarılmış olur; uygulamayı kullanarak ve kayıt olarak buna onay vermiş olursun. Reklam
-hizmeti için Google verileri kendi küresel altyapısında işleyebilir.</p>
+nedenle yurt dışına aktarılmış olur; uygulamayı kullanarak ve kayıt olarak buna onay vermiş olursun. Reklam,
+e-posta, giriş, abonelik ve bildirim hizmetleri için yukarıdaki sağlayıcılar verileri kendi altyapılarında (ABD
+dâhil) işleyebilir.</p>
 
 <h2>10. Çocuklar</h2>
 <p>Orvenna 13 yaşından küçükler için tasarlanmamıştır ve bu yaştaki çocuklardan bilerek veri toplamayız. Böyle bir
@@ -158,7 +174,14 @@ You can send questions to <a href="mailto:orvenna.app@gmail.com">orvenna.app@gma
 <h2>1. Data we collect</h2>
 <ul>
   <li><strong>Account details:</strong> your name, email address, username and password. Your password is never
-    stored in plain text; only a one-way hash (scrypt) is kept.</li>
+    stored in plain text; only a one-way hash (scrypt) is kept. If you sign in with Apple or Google, we receive only
+    your account identifier, email address (Apple's relay address if you chose to hide it) and name; we never see
+    your Apple/Google password.</li>
+  <li><strong>Subscription details:</strong> if you buy Orvenna+, Apple (App Store) takes the payment; we never see
+    your card details. Your subscription status (active or not, when it ends) is checked through RevenueCat using a
+    random subscription ID; your name and email are not sent to RevenueCat.</li>
+  <li><strong>Notification address:</strong> if you allow notifications, your phone's push token and the app's
+    language are stored; they are deleted when you turn notifications off or sign out.</li>
   <li><strong>Run data:</strong> the GPS track, date, duration and distance of runs you record in the app, upload as
     a GPX file or import from Apple Health / Health Connect, and the completed routes, times, points and badges
     calculated from them.</li>
@@ -181,7 +204,9 @@ You can send questions to <a href="mailto:orvenna.app@gmail.com">orvenna.app@gma
   <li>To verify whether a run really completed a route, and to calculate points, records, badges and leaderboards.</li>
   <li>To provide social features such as friends, the feed, clubs and comments.</li>
   <li>To prevent cheating and abuse and keep the app secure and working.</li>
-  <li>To show ads in the free version.</li>
+  <li>To show ads in the free version and to verify Orvenna+ subscriptions.</li>
+  <li>To email you a reset code when you forget your password, and to send you notifications (such as friend
+    requests, kudos, appeal results and club events).</li>
 </ul>
 <p>Our legal bases are performance of a contract (providing the service), legitimate interests (security and cheat
 prevention) and your consent (location, Health access and, where required, ads). You can withdraw consent at any
@@ -210,6 +235,12 @@ shared with these service providers:</p>
 <ul>
   <li><strong>Hetzner Online GmbH (Germany):</strong> hosts Orvenna's server and database.</li>
   <li><strong>Google (AdMob):</strong> as described above, in the free version only.</li>
+  <li><strong>Apple and RevenueCat, Inc. (USA):</strong> subscription payment and checking subscription status (a
+    random subscription ID and purchase details; your name and email are not sent).</li>
+  <li><strong>Sign in with Apple / Google:</strong> only if you sign in that way, to verify your identity.</li>
+  <li><strong>Expo (650 Industries, USA) and Apple Push Notification service:</strong> the notification address and
+    the notification text, to deliver notifications to your phone.</li>
+  <li><strong>Google (Gmail):</strong> password reset emails are sent from Orvenna's Gmail account.</li>
   <li><strong>Apple / Google map services:</strong> maps in the app are drawn by your phone's map service (Apple Maps
     on iOS); the map area you view is sent to that service.</li>
   <li><strong>OpenStreetMap-based routing and elevation services:</strong> when you suggest a route, only the route's
@@ -240,7 +271,8 @@ the data protection authority in your country (in the UK, the ICO; in Türkiye, 
 
 <h2>9. International transfers</h2>
 <p>Your data is stored on servers in the European Union (Germany). If you use the app from outside the EU, your data
-is therefore transferred to the EU. For the ad service, Google may process data on its global infrastructure.</p>
+is therefore transferred to the EU. For ads, email, sign-in, subscriptions and notifications, the providers above may
+process data on their own infrastructure (including in the USA).</p>
 
 <h2>10. Children</h2>
 <p>Orvenna is not intended for children under 13, and we do not knowingly collect data from them. If we learn of such
